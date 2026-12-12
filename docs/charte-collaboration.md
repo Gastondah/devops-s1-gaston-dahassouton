@@ -67,3 +67,10 @@ Une tâche est considérée comme terminée lorsque :
 ## 7. Principe général
 
 Chaque contributeur est responsable de la qualité de ses modifications. La communication, la revue mutuelle et la synchronisation régulière sont essentielles pour assurer une collaboration efficace.
+
+## 8. Sécurité et protection des données
+
+- Ne jamais publier de mot de passe, token ou clé API.
+- Ne pas intégrer de données personnelles inutiles.
+- Vérifier les fichiers avant chaque publication.
+- Utiliser un fichier `.gitignore` pour exclure les fichiers temporaires et sensibles.
