@@ -11,7 +11,7 @@ class CalculatriceTest {
 
     @Test
     void testerAddition() {
-        assertEquals(10, calculatrice.additionner(5, 5));
+        assertEquals(100, calculatrice.additionner(5, 5));
     }
 
     @Test
